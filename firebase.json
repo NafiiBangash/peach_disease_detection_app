@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"peach-doctor","appId":"1:575919715635:android:55f33fd0f5bb63c9a6fa46","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"peach-doctor","configurations":{"android":"1:575919715635:android:55f33fd0f5bb63c9a6fa46","ios":"1:575919715635:ios:4fbbbf809af87dd5a6fa46"}}}}}}

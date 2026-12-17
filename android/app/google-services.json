@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575919715635",
+    "project_id": "peach-doctor",
+    "storage_bucket": "peach-doctor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575919715635:android:55f33fd0f5bb63c9a6fa46",
+        "android_client_info": {
+          "package_name": "com.example.peach_detect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK8rUpWdrUGGITm3QX6cVkSfnHppvBY8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
